@@ -9,15 +9,15 @@ Para detectar la línea, se ha implementado un proceso que consta de varios paso
 <p align="center">
   <img src="https://github.com/Hugogp/blog_robotica_MUVA/assets/45901550/18e963b7-5fd0-439d-b5d8-5f53c2f35f88" alt="rojo" width="700">
 </p>
-
 <p align="center">Detección de la línea roja</p>
 
 ## Detección del centroide
 
 Para obtener el centroide, se extrae el centro de masas de la línea detectada. Sin embargo, surgen problemas al usar el centroide sin más, ya que se encuentra muy cerca del coche, teniendo poco tiempo de reacción al detectar cambios por lo que se desea que este a una distancia suficientemente alejada del coche. Para ello, se establece a blanco parte de la mitad inferior de la imagen, descartando información y obteniendo un centroide más alejado del coche.
 El resultado se puede ver en la siguiente imagen.
-
-![Centroide_desplazado](https://github.com/Hugogp/blog_robotica_MUVA/assets/45901550/dc00ecb9-831f-4c67-8752-80da9712896c)
+<p align="center">
+  <img src="https://github.com/Hugogp/blog_robotica_MUVA/assets/45901550/dc00ecb9-831f-4c67-8752-80da9712896c" alt="Centroide_desplazado" width="700">
+</p>
 <p align="center">Detección del centroide ya desplazado</p>
 
 ## Calculo del error
