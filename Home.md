@@ -1,1 +1,2 @@
-# Welcome to the blog_robotica_MUVA wiki!
+En este blog se recogen los avances realizados en las practicas de Visión Robótica del MUVA.
+
