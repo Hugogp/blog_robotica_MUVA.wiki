@@ -14,3 +14,9 @@ Para obtener el centroide, se extrae el centro de masas de la línea detectada. 
 El resultado se puede ver en la siguiente imagen.
 
 ![Centroide_desplazado](https://github.com/Hugogp/blog_robotica_MUVA/assets/45901550/dc00ecb9-831f-4c67-8752-80da9712896c)
+
+## Calculo del error
+
+Una vez obtenido el calculo del centroide, se toma el centro del primer frame como referencia para el punto ideal en el que se debería encontrar en centroide de la linea roja en los frames detectados.
+
+# 1º Versión
