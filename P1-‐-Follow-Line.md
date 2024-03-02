@@ -36,3 +36,14 @@ Se identificó un error donde la salida del PD mostraba un comportamiento contra
 Para la segunda versión se llevo a cabo la implementación de un PD adicional, esta vez para regular la velocidad lineal. Para este segundo PD no basta solo con usar la formula básica ya que lo que se busca es una velocidad lineal inversamente proporcional al error que se obtiene. También hay que tener en cuenta que no nos interesa una velocidad lineal negativa, por lo que no importa el signo del resultado del PD. 
 
 Todo esto se consigue con la función $v = \max\left(\frac{1}{|PD| + \epsilon}, 1\right)$ , contemplando adicionalmente una velocidad mínima de 1 y la suma de un $\epsilon$ para estabilizar el cálculo y evitar el 0.
+
+Una vez ajustados las Kp y Kd de ambos PD's, el coche ha conseguido completar el circuito en un tiempo de simulación de 1 minuto y 35 segundos a una velocidad máxima de 10 m/s.
+
+# Nuevos ajustes
+
+Tras varias pruebas se decidió alejar un poco más el centroide del coche, lo llevo a un recorrido con una oscilación menor sin mucho cambio en el tiempo por vuelta.
+
+# Resultados
+A continuación se presenta los videos para los circuitos Simple, Montmelo, Montreal y Nürburgring.
+
+
