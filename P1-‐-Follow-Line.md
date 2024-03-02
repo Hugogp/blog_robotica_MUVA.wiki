@@ -14,6 +14,7 @@ Para detectar la línea, se ha implementado un proceso que consta de varios paso
 ## Detección del centroide
 
 Para obtener el centroide, se extrae el centro de masas de la línea detectada. Sin embargo, surgen problemas al usar el centroide sin más, ya que se encuentra muy cerca del coche, teniendo poco tiempo de reacción al detectar cambios por lo que se desea que este a una distancia suficientemente alejada del coche. Para ello, se establece a blanco parte de la mitad inferior de la imagen, descartando información y obteniendo un centroide más alejado del coche.
+
 El resultado se puede ver en la siguiente imagen.
 <p align="center">
   <img src="https://github.com/Hugogp/blog_robotica_MUVA/assets/45901550/dc00ecb9-831f-4c67-8752-80da9712896c" alt="Centroide_desplazado" width="700">
@@ -26,8 +27,10 @@ Una vez obtenido el calculo del centroide, se toma el centro del primer frame co
 
 # 1º Versión
 
-En esta primera versión se lleva a cabo la implementación de un PD para la regulación de la velocidad angular, manteniendo una velocidad lineal constante durante todo el recorrido. Tras múltiples ajustes a las variables Kp y Kd se consiguió completar el circuito sin problemas, aunque a una velocidad baja de 2. Este primer acercamiento a la solución es prometedor pero no óptimo. Se identificó un error donde la salida del PD mostraba un comportamiento contrario al esperado. Específicamente, al detectar un error hacia la izquierda, el sistema giraba hacia la izquierda. Este problema probablemente se debía a la manera en que se calculaba el error. Por suerte, se pudo solucionar de manera sencilla invirtiendo el signo del resultado del PD.
+En esta primera versión se lleva a cabo la implementación de un PD para la regulación de la velocidad angular, manteniendo una velocidad lineal constante durante todo el recorrido. Tras múltiples ajustes a las variables Kp y Kd se consiguió completar el circuito sin problemas, aunque a una velocidad baja de 2. Este primer acercamiento a la solución es prometedor pero no óptimo. 
+
+Se identificó un error donde la salida del PD mostraba un comportamiento contrario al esperado. Específicamente, al detectar un error hacia la izquierda, el sistema giraba hacia la izquierda. Este problema probablemente se debía a la manera en que se calculaba el error. Por suerte, se pudo solucionar de manera sencilla invirtiendo el signo del resultado del PD.
 
 # 2º Versión
 
-Para la segunda versión se llevo a cabo la implementación de un PD adicional, esta vez para refular la velocidad lineal.
+Para la segunda versión se llevo a cabo la implementación de un PD adicional, esta vez para regular la velocidad lineal.
