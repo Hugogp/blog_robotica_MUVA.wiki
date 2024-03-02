@@ -44,6 +44,6 @@ Una vez ajustados las Kp y Kd de ambos PD's, el coche ha conseguido completar el
 Tras varias pruebas se decidió alejar un poco más el centroide del coche, lo llevo a un recorrido con una oscilación menor sin mucho cambio en el tiempo por vuelta.
 
 # Resultados
-A continuación se presenta los videos para los circuitos Simple, Montmelo, Montreal y Nürburgring. Se pueden visualizar en mi [OneDrive](https://urjc-my.sharepoint.com/:f:/g/personal/h_gilp_alumnos_urjc_es/Eqs8wtjp0I1At9DNK8I0Yl8BK4G57p4z_DfxV2ra0oPnJw?e=7CmxdN)
+A continuación se presenta los videos para los circuitos Simple, Montmelo, Montreal y Nürburgring. Se pueden visualizar en mi [OneDrive](https://urjc-my.sharepoint.com/:f:/g/personal/h_gilp_alumnos_urjc_es/Eqs8wtjp0I1At9DNK8I0Yl8BK4G57p4z_DfxV2ra0oPnJw?e=7CmxdN).
 
 
