@@ -33,4 +33,6 @@ Se identificó un error donde la salida del PD mostraba un comportamiento contra
 
 # 2º Versión
 
-Para la segunda versión se llevo a cabo la implementación de un PD adicional, esta vez para regular la velocidad lineal.
+Para la segunda versión se llevo a cabo la implementación de un PD adicional, esta vez para regular la velocidad lineal. Para este segundo PD no basta solo con usar la formula básica ya que lo que se busca es una velocidad lineal inversamente proporcional al error que se obtiene. También hay que tener en cuenta que no nos interesa una velocidad lineal negativa, por lo que no importa el signo del resultado del PD. Todo esto se consigue con la función 
+
+$v = \max\left(\frac{1}{|u| + \epsilon}, 1\right)$
