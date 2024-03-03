@@ -25,6 +25,10 @@ El resultado se puede ver en la siguiente imagen.
 
 Una vez obtenido el calculo del centroide, se toma el centro del primer frame como referencia para el punto ideal en el que se debería encontrar en centroide de la línea roja en los frames detectados. Tras esto simplemente se toma la diferencia del centroide detectado en el frame con el punto ideal, obteniendo el error.
 
+# Prototipo
+
+
+
 # 1º Versión
 
 En esta primera versión se lleva a cabo la implementación de un PD para la regulación de la velocidad angular, manteniendo una velocidad lineal constante durante todo el recorrido. Tras múltiples ajustes a las variables Kp y Kd se consiguió completar el circuito sin problemas, aunque a una velocidad baja de 2. Este primer acercamiento a la solución es prometedor pero no óptimo. 
