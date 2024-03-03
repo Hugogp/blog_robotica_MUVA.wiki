@@ -45,7 +45,7 @@ Una vez ajustados las Kp y Kd de ambos PD's, el coche ha conseguido completar el
 
 # Nuevos ajustes
 
-Tras varias pruebas se decidió alejar un poco más el centroide del coche, lo llevo a un recorrido con una oscilación menor sin mucho cambio en el tiempo por vuelta.
+Tras varias pruebas se decidió alejar un poco más el centroide del coche, lo que llevo a un recorrido con una oscilación menor sin mucho cambio en el tiempo por vuelta.
 
 Debido a que el coche no tiene una cámara cíclope sino que esta ligeramente desplazada a la izquierda se le añadió un margen al centroide origen, consiguiendo así que el coche se centre completamente sobre la línea roja tanto al principio como durante el recorrido.
 
