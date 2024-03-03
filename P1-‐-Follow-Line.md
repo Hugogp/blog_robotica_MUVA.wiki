@@ -1,6 +1,6 @@
 # Preprocesamiento
 
-Para poder llevar a cabo el ejercicio inicialmente llevo a cabo un sencillo preprocesamiento de la imagen capturada por el coche. Primero se lleva a cabo la detección de la línea roja y posteriormente el centroide que se usara para calcular el error.
+Para poder llevar a cabo el ejercicio inicialmente llevo a cabo un sencillo preprocesamiento de la imagen capturada por el coche. Primero, se lleva a cabo la detección de la línea roja y posteriormente el centroide que se usara para calcular el error.
 
 ## Detección de la línea roja
 
