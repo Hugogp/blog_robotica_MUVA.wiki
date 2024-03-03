@@ -27,7 +27,7 @@ Una vez obtenido el calculo del centroide, se toma el centro del primer frame co
 
 # Prototipo
 
-
+Inicialmente se llevo a cabo la implementación de una solución reactiva, ajustando los valores de ambas velocidades según unos márgenes de error planteados. Sin embargo, esta implementación se dejo de lado debido a que, aunque conseguía recorrer parte del circuito, no lo hacía de una manera óptima y robusta en comparación con otras posibles implementaciones.
 
 # 1º Versión
 
