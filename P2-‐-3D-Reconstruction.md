@@ -6,6 +6,8 @@ Inicialmente se preparan ambas imágenes para su análisis y extracción de cara
 
 En este paso se exploran los píxeles de la imagen izquierda procesada y se selecciona un subconjunto de puntos relevantes como puntos de interés. Para simplificar el proceso, se elige tomar solo un subconjunto de estos puntos de interés, en lugar de todos, con el objetivo de reducir la carga computacional y mejorar la eficiencia del algoritmo. Estos puntos de interés son seleccionados de manera regular a lo largo de la imagen, asegurando una distribución uniforme y cada punto de interés seleccionado se proyecta en el espacio tridimensional.
 
+![preprocesado](https://github.com/Hugogp/blog_robotica_MUVA/assets/45901550/2a6c6631-20c7-479c-845b-c83e6ceea55a)
+
 # Línea epipolar
 
 ![Epipolar](https://github.com/Hugogp/blog_robotica_MUVA/assets/45901550/4f8911df-0a14-4a5c-945a-f799e5247848)
