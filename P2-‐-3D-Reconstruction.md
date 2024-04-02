@@ -49,4 +49,6 @@ Para llevar a cabo la triangulación primero se calculan los vectores del punto 
 
 # Resultados
 El resultado se puede observar en el siguiente 
-[link](https://urjc-my.sharepoint.com/:f:/g/personal/h_gilp_alumnos_urjc_es/EqESxWesfxlDi4bAn_9V5zUBDtKEAgTUClD1S5w1m61gJg?e=4cU5uY)
+[link](https://urjc-my.sharepoint.com/:f:/g/personal/h_gilp_alumnos_urjc_es/EqESxWesfxlDi4bAn_9V5zUBDtKEAgTUClD1S5w1m61gJg?e=4cU5uY).
+
+Como se puede observar, mientras menos puntos se seleccionen para la reconstrucción, peor será la precisión de la representación, pero será más eficiente computacionalmente.
