@@ -48,4 +48,4 @@ En un inicio, el calculo de similitud se realizaba mediante SAD, pero tras varia
 Para llevar a cabo la triangulación primero se calculan los vectores del punto original y el homólogo con sus respectivos centros de cámara. Utilizando estos datos, así como la distancia entre las cámaras, se calcula la posición tridimensional del punto mediante el método de triangulación. Esto implica resolver un sistema Ax = t para determinar las coordenadas tridimensionales del punto en el espacio. El resultado de este proceso es la posición tridimensional estimada del punto en la escena.
 
 # Resultados
-El resultado se puede observar en
+El resultado se puede observar en el siguiente [link]()
