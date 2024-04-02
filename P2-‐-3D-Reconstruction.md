@@ -40,7 +40,7 @@ En cada posición a lo largo de la línea, compara la región de la ventana en l
 <p align="center">
   <img src="https://github.com/Hugogp/blog_robotica_MUVA/assets/45901550/0f4d6c96-5385-4645-b923-83da25b0e593" alt="rojo" width="700">
 </p>
-<p align="center">Punto homólogo.</p>
+<p align="center">Punto homólogo en el punto verde sobre la recta epipolar.</p>
 
 En un inicio, el calculo de similitud se realizaba mediante _Suma de Diferencias Absolutas_(SAD), pero tras varias pruebas, se decidió dejar de usar este ya que `matchTemplate()` proporcionaba mejores resultados.
 
