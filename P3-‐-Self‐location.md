@@ -32,4 +32,8 @@ Para llevar a cabo la detección de las balizas se ha usado la librería *Aruco*
 
 # Auto localización de la cámara
 
+Para resolver el problema de auto localización de la cámara se ha usado el metodo de Perspective-N-Points. En cada iteración del bucle principal, se procesa un nuevo frame del video. Se convierte el frame a escala de grises y se detectan los marcadores ArUco en él. Para cada marcador encontrado, se estima su pose en relación con la cámara utilizando `solvePnP()`, lo que proporciona la rotación (R) y la traslación (tvec) de la cámara. Se proyectan los ejes del sistema de coordenadas en función de la pose estimada y se dibujan en un gráfico 3D. Luego, se calcula el centro de la cámara y se almacena en una lista junto con los puntos anteriores. Estos puntos se visualizan en el gráfico 3D, con puntos más antiguos en azul y el punto más reciente en rojo. Finalmente, se actualiza la visualización del gráfico en cada iteración para mostrar los cambios en la posición de la cámara a lo largo del video.
+
 # Resultados
+
+En el siguiente [link]() se puede observar los resultados obtenidos.
