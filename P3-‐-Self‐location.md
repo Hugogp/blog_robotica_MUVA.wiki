@@ -1,1 +1,1 @@
-# Caalibración de la cámara
+# Calibración de la cámara
