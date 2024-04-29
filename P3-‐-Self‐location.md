@@ -5,14 +5,14 @@
 </p>
 <p align="center">Plantilla de calibración.</p>
 
-El primer paso es la calibración de la cámara en uso, con el fin de obtener las matrices de la cámara, de las que se harán uso posteriormente para la auto localización. Para ello se ha usado una \textit{Checkerboard} común de 8x6, además de un conjunto de 100 imágenes en un recorrido de cúpula alrededor de la plantilla. Para llevar a cabo este paso se ha hecho uso de material previamente realizado en la asignatura de \textit{Visión Tridimensional}.
+El primer paso es la calibración de la cámara en uso, con el fin de obtener las matrices de la cámara, de las que se harán uso posteriormente para la auto localización. Para ello se ha usado una *Checkerboard* común de 8x6, además de un conjunto de 100 imágenes en un recorrido de cúpula alrededor de la plantilla. Para llevar a cabo este paso se ha hecho uso de material previamente realizado en la asignatura de *Visión Tridimensional*.
 
 <p align="center">
   <img src="https://github.com/Hugogp/blog_robotica_MUVA/assets/45901550/8b13c2ff-6859-4769-a4a3-8d7405026804" alt="rojo" width="500">
 </p>
 <p align="center">Calibración completa.</p>
 
-Tras llevar a cabo la calibración se puede observar la correcta detección de la plantilla, además de obtener un \textit{rms} inferior a 1, indicando una calibración con un buen nivel de precisión.
+Tras llevar a cabo la calibración se puede observar la correcta detección de la plantilla, además de obtener un *rms* inferior a 1, indicando una calibración con un buen nivel de precisión.
 
 # Detección de la baliza
 
