@@ -23,7 +23,7 @@ Tras llevar a cabo la calibración se puede observar la correcta detección de l
 </p>
 <p align="center">Baliza de Aruco.</p>
 
-Para llevvar a cabo la detección de las balizas se ha usado la librería *Aruco*. La baliza se ha obtenido mediante un 
+Para llevar a cabo la detección de las balizas se ha usado la librería *Aruco*. La baliza se ha obtenido mediante un [generador de balizas](https://chev.me/arucogen/). Primero, se crea una instancia del detector y, posteriormente, se hace uso de la función `detectMarkers()` con una imagen de grises para obtener los puntos de la baliza.
 
 <p align="center">
   <img src="https://github.com/Hugogp/blog_robotica_MUVA/assets/45901550/61acf147-f9d9-4a83-8b44-ee2289901a1a" alt="rojo" width="500">
